@@ -1,0 +1,16 @@
+# Build outputs
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
+
+# Local artefacts
+*.wav
+*.dylib
+*.so
+*.o

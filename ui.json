@@ -1,0 +1,206 @@
+{
+  "kit": {
+    "theme": "mpc-red",
+    "accent": "ffff4a3c"
+  },
+  "qlinkGroups": "columns",
+  "style": {
+    "background": "ff3a0a0a",
+    "accent": "ffff4a3c",
+    "text": "fffff4ec",
+    "muted": "ffc9a08a"
+  },
+  "pages": [
+    {
+      "name": "FILTER",
+      "background": "page_filter.png",
+      "art": [
+        {
+          "image": "lfo_shape_strip.png",
+          "x": 983,
+          "y": 497,
+          "w": 278,
+          "h": 107,
+          "param": "LFO Shape",
+          "frames": 6
+        }
+      ],
+      "controls": [
+        {
+          "param": "Cutoff 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Mix 2-1",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Distortion",
+          "widget": "knob"
+        },
+        {
+          "param": "Env Amt 1",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Cutoff 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Mix 1-2",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "LFO Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Env Amt 2",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Feedback 1",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "FM 2-1",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO Intens",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Feedback 2",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "FM 1-2",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO Shape",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        "empty"
+      ]
+    },
+    {
+      "name": "DELAY",
+      "background": "page_delay.png",
+      "controls": [
+        {
+          "param": "Program",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Delay In 1",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Mix",
+          "widget": "fader"
+        },
+        "empty",
+        {
+          "param": "Para 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay FB 1",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Level",
+          "widget": "fader"
+        },
+        "empty",
+        {
+          "param": "Para 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay In 2",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Limiter",
+          "widget": "switch"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "Delay FB 2",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        "empty"
+      ]
+    },
+    {
+      "name": "Tweaks",
+      "controls": [
+        {
+          "param": "Filter",
+          "widget": "switch"
+        },
+        {
+          "param": "Drive",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Level Trim",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        {
+          "param": "Slope",
+          "widget": "switch"
+        },
+        {
+          "param": "Delay Char",
+          "widget": "switch"
+        },
+        {
+          "param": "Oversampling",
+          "widget": "switch"
+        },
+        "empty",
+        {
+          "param": "Type",
+          "widget": "switch"
+        },
+        {
+          "param": "Program Morph",
+          "widget": "switch"
+        },
+        "empty",
+        "empty",
+        {
+          "param": "FB Tap",
+          "widget": "switch"
+        },
+        "empty",
+        "empty",
+        "empty"
+      ],
+      "background": "page_tweaks.png"
+    }
+  ]
+}

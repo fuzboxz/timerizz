@@ -1,0 +1,47 @@
+{
+  "name": "Timerizz",
+  "manufacturer": "Fuzboxz",
+  "version": "1.0.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Tmrz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Timerizz",
+  "knobs": [
+    {
+      "parameter": 14,
+      "label": "Program"
+    },
+    {
+      "parameter": 6,
+      "label": "Cutoff 1"
+    },
+    {
+      "parameter": 8,
+      "label": "Fdbk 1"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 7,
+      "label": "Cutoff 2"
+    },
+    {
+      "parameter": 9,
+      "label": "Fdbk 2"
+    },
+    {
+      "parameter": 17,
+      "label": "Delay In"
+    }
+  ],
+  "file32": "VST/timerizz-arm32.so",
+  "file64": "VST/timerizz-arm64.so",
+  "description": "Time-woven stereo filter feedback matrix: twin 24dB ladders, cross-feedback, cross-FM, envelope/LFO and eight delay programs.",
+  "author": "Fuzboxz",
+  "url": "",
+  "license": "MIT"
+}

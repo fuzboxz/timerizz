@@ -1,0 +1,23 @@
+diff --git a/framework/mpc_plugin.h b/framework/mpc_plugin.h
+index c1f1ad5..c1e5dcb 100644
+--- a/framework/mpc_plugin.h
++++ b/framework/mpc_plugin.h
+@@ -934,7 +934,17 @@ inline VstIntPtr dispatcher(AEffect* e, VstInt32 opcode, VstInt32 index, VstIntP
+             std::free(e);
+             return 0;
+ 
+-        case effSetProgram: p->setProgram((int)value); return 0;
++        case effSetProgram:
++            p->setProgram((int)value);
++            // timerizz local SDK patch: setProgram applies the preset's values, but the MPC
++            // host does not poll parameters after effSetProgram, so the skin kept showing
++            // stale values until a control was touched. Tell the host each parameter moved
++            // (audioMasterAutomate) and ask for a display update (page rebuild), mirroring
++            // the setMpe() notify idiom. Runs on the host's dispatcher thread. Re-apply this
++            // patch if the SDK is updated.
++            for (int k = 0; k < p->numParams(); ++k) p->notifyHostParameterChanged(k);
++            p->requestDisplayUpdate();
++            return 0;
+         case effGetProgram: return p->currentProgram();
+         case effSetProgramName: return 0;
+         case effGetProgramName: copyString(str, kVstMaxProgNameLen + 1, p->programName(p->currentProgram())); return 0;
